@@ -1,0 +1,13 @@
+<web-app>
+
+    <servlet>
+        <servlet-name>SimpleInterestServlet</servlet-name>
+        <servlet-class>SimpleInterestServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>SimpleInterestServlet</servlet-name>
+        <url-pattern>/SimpleInterestServlet</url-pattern>
+    </servlet-mapping>
+
+</web-app>
